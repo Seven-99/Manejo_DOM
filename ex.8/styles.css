@@ -1,0 +1,11 @@
+input.correcto {
+  border: 2px solid #2a9d8f;
+}
+input.errorInput {
+  border: 2px solid #e63946;
+}
+.error {
+  color: #e63946;
+  font-size: 0.8rem;
+  height: 1rem;
+}

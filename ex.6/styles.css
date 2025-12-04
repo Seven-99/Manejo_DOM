@@ -1,0 +1,17 @@
+.tabs {
+  margin-bottom: 10px;
+}
+
+.tab.active {
+  background: #457b9d;
+  color: white;
+}
+
+.oculto {
+  display: none;
+}
+
+.panel {
+  padding: 10px;
+  border: 1px solid #ccc;
+}

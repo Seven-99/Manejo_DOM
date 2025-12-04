@@ -1,0 +1,7 @@
+#valor {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+button:disabled {
+  opacity: 0.4;
+}

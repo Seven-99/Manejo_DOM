@@ -1,0 +1,15 @@
+.item {
+  border: 1px solid #ccc;
+  margin-bottom: 8px;
+}
+
+.pregunta {
+  background: #f1faee;
+  padding: 10px;
+  cursor: pointer;
+}
+
+.respuesta {
+  padding: 10px;
+  display: none;
+}
